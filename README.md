@@ -118,6 +118,10 @@ There's more detail on how it works, including the BookOrbit API calls it makes,
 [docs/](docs/README.md). [NOTES.md](NOTES.md) is a collection of things learned about the
 PocketBook firmware and SDK, and [TODO.md](TODO.md) is the to-do list.
 
+[AGENTS.md](AGENTS.md) has the rules for working on the code, for people and coding agents
+alike. If you use Claude Code, add a `CLAUDE.md` at the root with the line `@AGENTS.md`.
+Git ignores it.
+
 ## Diagnostics
 
 The app writes `pbookorbit.log` to the root of the device's storage. It's cleared every
